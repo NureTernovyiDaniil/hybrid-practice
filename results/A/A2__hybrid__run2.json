@@ -1,0 +1,129 @@
+{
+ "problem": "A2",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-09T04:52:25",
+ "answer": null,
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Algorithms": [
+       1,
+       3
+      ],
+      "Databases": [
+       1,
+       3
+      ],
+      "Networks": [
+       1,
+       3
+      ],
+      "Statistics": [
+       1,
+       3
+      ]
+     },
+     "all_different": [
+      [
+       "Algorithms",
+       "Databases",
+       "Networks",
+       "Statistics"
+      ]
+     ],
+     "constraints": [
+      "Iryna[0] + 1 == Algorithms[0] + 1 == Databases[0]",
+      "Oleh[0] + 1 == Databases[0] + 1 == Networks[0]",
+      "Marta[0] + 1 == Networks[0] + 1 == Statistics[0]",
+      "Denys[0] + 1 == Algorithms[0] + 1 == Networks[0]",
+      "Sofiia[0] + 1 == Databases[0] + 1 == Statistics[0]",
+      "Yurii[0] + 1 == Algorithms[0] + 1 == Statistics[0]",
+      "Networks[0] != 1",
+      "Algorithms[0] != Networks[0]",
+      "Databases[0] != Networks[0]",
+      "Algorithms[0] != Statistics[0]",
+      "Databases[0] != Statistics[0]"
+     ]
+    },
+    "errors": [
+     "unsupported syntax: Subscript"
+    ]
+   },
+   {
+    "ir": {
+     "variables": {
+      "Algorithms": [
+       1,
+       3
+      ],
+      "Databases": [
+       1,
+       3
+      ],
+      "Networks": [
+       1,
+       3
+      ],
+      "Statistics": [
+       1,
+       3
+      ]
+     },
+     "all_different": [
+      [
+       "Algorithms",
+       "Databases",
+       "Networks",
+       "Statistics"
+      ]
+     ],
+     "constraints": [
+      "Algorithms + Databases + Networks + Statistics == 3",
+      "Algorithms + Networks != 2",
+      "Databases + Networks != 2",
+      "Algorithms + Statistics != 2",
+      "Databases + Statistics != 2",
+      "Algorithms + Networks != 1",
+      "Algorithms + Statistics != 1",
+      "Databases + Networks != 1",
+      "Databases + Statistics != 1",
+      "Algorithms + Databases != 1",
+      "Algorithms + Databases != 2",
+      "Algorithms + Databases != 3",
+      "Algorithms + Networks != 1",
+      "Algorithms + Networks != 2",
+      "Algorithms + Networks != 3",
+      "Algorithms + Statistics != 1",
+      "Algorithms + Statistics != 2",
+      "Algorithms + Statistics != 3",
+      "Databases + Networks != 1",
+      "Databases + Networks != 2",
+      "Databases + Networks != 3",
+      "Databases + Statistics != 1",
+      "Databases + Statistics != 2",
+      "Databases + Statistics != 3",
+      "Networks + Statistics != 1",
+      "Networks + Statistics != 2",
+      "Networks + Statistics != 3",
+      "Algorithms - Networks == 0",
+      "Algorithms - Statistics == 0",
+      "Databases - Networks == 0",
+      "Databases - Statistics == 0",
+      "Networks - Monday == 0"
+     ]
+    },
+    "errors": [
+     "unknown variable: Monday"
+    ]
+   }
+  ]
+ },
+ "error": "HybridError: invalid IR: unknown variable: Monday",
+ "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\artexxx\\Documents\\Nure\\hybrid-practice-ternovyi\\src\\run.py\", line 41, in run_one\n    out = PIPELINES[name].solve(problem)\n  File \"C:\\Users\\artexxx\\Documents\\Nure\\hybrid-practice-ternovyi\\src\\hybrid.py\", line 165, in solve\n    raise HybridError(f\"invalid IR: {feedback}\", trace)\nhybrid.HybridError: invalid IR: unknown variable: Monday\n",
+ "seconds": 5.1,
+ "llm_calls": 2
+}

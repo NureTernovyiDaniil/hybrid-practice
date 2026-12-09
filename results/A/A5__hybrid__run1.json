@@ -1,0 +1,62 @@
+{
+ "problem": "A5",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-09T04:53:31",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Anna": [
+       1,
+       4
+      ],
+      "Bohdan": [
+       1,
+       4
+      ],
+      "Kira": [
+       1,
+       4
+      ],
+      "Dmytro": [
+       1,
+       4
+      ]
+     },
+     "all_different": [
+      [
+       "Anna",
+       "Bohdan",
+       "Kira",
+       "Dmytro"
+      ]
+     ],
+     "constraints": [
+      "Kira == Anna + 1",
+      "Bohdan == Anna + 2",
+      "Dmytro != 1",
+      "Dmytro != 4"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "none",
+   "n_solutions": 0,
+   "objective": null,
+   "first_solution": null
+  }
+ },
+ "error": null,
+ "seconds": 1.1,
+ "llm_calls": 1
+}

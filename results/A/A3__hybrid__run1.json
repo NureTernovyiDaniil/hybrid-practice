@@ -1,0 +1,228 @@
+{
+ "problem": "A3",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-09T04:52:58",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Red": [
+       1,
+       4
+      ],
+      "Gold": [
+       1,
+       4
+      ],
+      "English": [
+       1,
+       4
+      ],
+      "Testing": [
+       1,
+       4
+      ],
+      "UX": [
+       1,
+       4
+      ],
+      "Liana": [
+       1,
+       4
+      ],
+      "Marko": [
+       1,
+       4
+      ],
+      "Nadiia": [
+       1,
+       4
+      ],
+      "Polish": [
+       1,
+       4
+      ],
+      "Demo": [
+       1,
+       4
+      ]
+     },
+     "all_different": [
+      [
+       "Red",
+       "Gold"
+      ],
+      [
+       "English",
+       "Testing",
+       "UX",
+       "Liana",
+       "Marko",
+       "Nadiia",
+       "Polish",
+       "Demo"
+      ],
+      [
+       "Testing",
+       "UX"
+      ],
+      [
+       "Polish",
+       "Testing"
+      ],
+      [
+       "Polish",
+       "Marko"
+      ],
+      [
+       "Liana",
+       "Demo"
+      ],
+      [
+       "English",
+       "Gold"
+      ],
+      [
+       "Nadiia",
+       "Polish"
+      ]
+     ],
+     "constraints": [
+      "Red + 1 == Gold",
+      "Testing + 1 == UX",
+      "UX == 2",
+      "Testing == 2",
+      "Polish + 1 == Nadiia",
+      "Liana == Gold + 1",
+      "English == 4",
+      "Testing == 4",
+      "Polish + 1 == Marko",
+      "(Red == Polish) || (Gold == Polish)",
+      "(Red == Marko) || (Gold == Marko)",
+      "(Red == Polish) || (Gold == Polish)",
+      "(Red == Polish) || (Gold == Polish)",
+      "(Red == Polish) || (Gold == Polish)",
+      "(Red == Polish) || (Gold == Polish)"
+     ]
+    },
+    "errors": [
+     "invalid syntax (<unknown>, line 1)"
+    ]
+   },
+   {
+    "ir": {
+     "variables": {
+      "Red": [
+       1,
+       4
+      ],
+      "Gold": [
+       1,
+       4
+      ],
+      "English": [
+       1,
+       4
+      ],
+      "Testing": [
+       1,
+       4
+      ],
+      "UX": [
+       1,
+       4
+      ],
+      "Liana": [
+       1,
+       4
+      ],
+      "Marko": [
+       1,
+       4
+      ],
+      "Nadiia": [
+       1,
+       4
+      ],
+      "Polish": [
+       1,
+       4
+      ],
+      "Demo": [
+       1,
+       4
+      ],
+      "Speaker": [
+       1,
+       4
+      ],
+      "Topic": [
+       1,
+       4
+      ],
+      "Format": [
+       1,
+       4
+      ],
+      "Language": [
+       1,
+       4
+      ]
+     },
+     "all_different": [
+      [
+       "Red",
+       "Gold"
+      ],
+      [
+       "English",
+       "Testing",
+       "UX",
+       "Liana",
+       "Marko",
+       "Nadiia",
+       "Polish",
+       "Demo"
+      ],
+      [
+       "Speaker",
+       "Topic",
+       "Format",
+       "Language"
+      ]
+     ],
+     "constraints": [
+      "Red + 1 == Gold",
+      "Testing + 1 == Marko",
+      "UX == 2",
+      "Demo == 2",
+      "Polish + 1 == Nadiia",
+      "Liana == Gold - 1",
+      "Polish == 4",
+      "Testing == 4",
+      "Polish - Testing == 1",
+      "Polish - Marko == 1"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "none",
+   "n_solutions": 0,
+   "objective": null,
+   "first_solution": null
+  }
+ },
+ "error": null,
+ "seconds": 5.2,
+ "llm_calls": 2
+}
